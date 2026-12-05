@@ -2,9 +2,11 @@
 
 **Data Scientist & ML/AI Engineer** — I build production decision and prediction engines that businesses can rely on.
 
-I choose the best tool for the task at hand, and every bit of complexity justifies its cost. My day-to-day sits between statistics, machine learning, and the engineering that turns experiments into production systems.
+I choose the best tool for the task at hand, and ensure every bit of complexity justifies its cost.
 
-- **Currently exploring:** hierarchical and probabilistic forecasting, feature stores, agentic software development
+My day-to-day sits between statistics, machine learning, and the engineering that turns experiments into production systems.
+
+- **Currently exploring:** feature stores, agentic software development, casual inference
 - **Philosophy:** reproducible > clever
 
 [![Website](https://img.shields.io/badge/-rickarko.github.io-0A2540?style=flat-square)](https://rickarko.github.io)
