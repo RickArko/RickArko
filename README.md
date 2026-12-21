@@ -1,15 +1,15 @@
 # Rick Arko
 
-**Data Scientist & ML/AI Engineer** — I build production decision and prediction engines that businesses can rely on.
+**Data Scientist & ML/AI Engineer** — I build production decision and prediction engines.
 
 I choose the best tool for the task at hand, and ensure every bit of complexity justifies its cost.
 
 My day-to-day sits between statistics, machine learning, and the engineering that turns experiments into production systems.
 
-- **Currently exploring:** feature stores, agentic software development, casual inference
+- **Currently exploring:** agentic software development, home lab, local ai
 - **Philosophy:** reproducible > clever
 
-[![Website](https://img.shields.io/badge/-rickarko.github.io-0A2540?style=flat-square)](https://rickarko.github.io)
+[![Portfolio](https://img.shields.io/badge/-rickarko.github.io-0A2540?style=flat-square)](https://rickarko.github.io)
 [![Email](https://img.shields.io/badge/-Email-6D4AFF?style=flat-square&logo=protonmail&logoColor=white)](mailto:rickarko@pm.me)
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0D76A8?style=flat-square)](https://www.linkedin.com/in/RickArko/)
 
@@ -34,7 +34,7 @@ My day-to-day sits between statistics, machine learning, and the engineering tha
 
 ## Core Stack
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Polars](https://img.shields.io/badge/-Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![LightGBM](https://img.shields.io/badge/-LightGBM-2E8B57?style=flat-square) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Nixtla](https://img.shields.io/badge/-Nixtla-0A2540?style=flat-square) ![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![LangGraph](https://img.shields.io/badge/-LangGraph-1C3C3C?style=flat-square) ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![pandas](https://img.shields.io/badge/-pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Polars](https://img.shields.io/badge/-Polars-CD792C?style=flat-square&logo=polars&logoColor=white) ![LightGBM](https://img.shields.io/badge/-LightGBM-2E8B57?style=flat-square) ![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![Nixtla](https://img.shields.io/badge/-Nixtla-0A2540?style=flat-square) ![MLflow](https://img.shields.io/badge/-MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white) ![Claude Code](https://img.shields.io/badge/-Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 <details>
 <summary><strong>Full toolkit</strong></summary>
